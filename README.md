@@ -17,7 +17,7 @@ You can find a list of organizations who are using Couler in [ADOPTERS.md](ADOPT
 ## Why use Couler?
 
 Many workflow engines exist nowadays, e.g. [Argo Workflows](https://github.com/argoproj/argo-workflows), [Tekton Pipelines](https://tekton.dev/), and [Apache Airflow](https://airflow.apache.org/).
-However, their programming experience varies and they have different level of abstractions
+However, their programming experience varies and they have different levels of abstraction
 that are often obscure and complex. The code snippets below are some examples for constructing workflows
 using Apache Airflow and [Kubeflow Pipelines](https://github.com/kubeflow/pipelines/).
 
@@ -103,11 +103,11 @@ def recursive():
 </tr>
 </table>
 
-Couler is a system for unified Mechine Learning (ML) workflow optimization in cloud and the contributions are outlined below::
+Couler is a system for unified machine learning (ML) workflow optimization in cloud and the contributions are outlined below:
 
 * Simplicity and Extensibility: Couler provides a unified programming interface for workflow definition, ensuring independence from the workflow engine and compatibility with various workflow engines such as Argo Workflows, Airflow, and Tekton. 
 * Automation: Couler integrates LLMs in unified programming code generation. By leveraging LLMs, Couler facilitates the generation of unified programming code using NL descriptions. Additionally, we automate hyperparameters tuning through the integration of Dataset Card and Model Card, enhancing the effectiveness of the autoML process.
-* Efficiency: Couler introduces the Intermediate Representative (IR) to depict the workflow Directed Acyclic Graph (DAG), optimizing extensive workflow computations by dividing a large workflow into smaller ones for auto-parallelism optimization. Couler also implements dynamic caching of artifacts, which are the outputs of jobs in the workflow, to minimize redundant computations and ensure fault tolerance.
+* Efficiency: Couler introduces the Intermediate Representation (IR) to depict the workflow Directed Acyclic Graph (DAG), optimizing extensive workflow computations by dividing a large workflow into smaller ones for auto-parallelism optimization. Couler also implements dynamic caching of artifacts, which are the outputs of jobs in the workflow, to minimize redundant computations and ensure fault tolerance.
 * Open Source Community: The released open-source version of Couler has garnered adoption from multiple companies and end-users. For instance, over 3000 end users are utilizing Couler within Ant Group, and more than 20 companies have adopted Couler as their default workflow engine interface.
 
 Please see the following sections for installation guide and examples.
